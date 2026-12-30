@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/7b936d89-db83-4a69-b157-dc5680c15d7e" width="100%" alt="Banner">
+  <img src="https://github.com/user-attachments/assets/51d3e623-a1ab-4ea1-b36a-e6c0944223fd" width="100%" alt="Banner">
 </p>
 
 <p align="center">
@@ -43,11 +43,6 @@ If you got Permission Denied, You didn't run them as Root.
    ```basic
    G "Hello World!"
    G 'Hello World :D'
-   G '''
-    Hello World??
-    I can print more text
-    here!!!
-   '''
    ```
 2. **Run it**:
    ```basic
