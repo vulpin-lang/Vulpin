@@ -32,7 +32,7 @@
 or Download source!
 
 ```
-./build.sh
+./install.sh
 ```
 
 If you got Permission Denied, You didn't run them as Root.
