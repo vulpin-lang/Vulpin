@@ -1,0 +1,11 @@
+m rax, 10
+m rbx, 5
+add rax, rbx
+G rax
+cmp rax, 15
+je correct
+G"bad"
+jmp done
+L correct
+G"ok"
+L done

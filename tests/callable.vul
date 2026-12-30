@@ -1,0 +1,3 @@
+command=o"echo hi"
+G command
+o"echo immediate"!!

@@ -1,0 +1,23 @@
+score=85
+? score m 90
+    G"A"
+:
+? score m 80
+    G"B"
+:
+    G"C"
+;
+;
+J finish
+G"skipped"
+L finish
+G"jumped"
+fruit="apple"
+W fruit
+V"banana"
+G"yellow"
+V"apple"
+G"red or green"
+N
+G"unknown"
+Z

@@ -1,0 +1,31 @@
+l=[1,2,3]
+G l
+G l[0]
+G l[-1]
+l[0]=99
+G l
+
+d={"a":1,"b":2}
+G d["a"]
+d["c"]=3
+G d
+s={1,2,3}
+? 2 in s
+    G"found it"
+;
+G s+{4}
+G s-{2}
+G len(l)
+push(l,4)
+G l
+G keys(d)
+G values(d)
+G pop(l)
+G l
+spaced=" hello world "
+G spaced.S
+name="hello world"
+G name.U
+G name.L
+G name.T
+G name.C

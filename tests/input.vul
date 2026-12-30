@@ -1,0 +1,4 @@
+K user "Your name: "
+G"Hi, "+user
+K age"Age: "I
+G age

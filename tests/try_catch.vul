@@ -1,0 +1,13 @@
+T
+    x=10
+    y=0
+    G x/y
+C"err"
+    G"Error: "+err
+Y
+G"Continues..."
+T
+    y=unknown+3
+C"problem"
+    G"Caught: "+problem
+Y

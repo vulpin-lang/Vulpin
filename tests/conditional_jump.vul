@@ -1,0 +1,5 @@
+x=5
+? x > 3 J skip
+G"Not printed"
+L skip
+G"Printed"

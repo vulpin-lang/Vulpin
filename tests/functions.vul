@@ -1,0 +1,18 @@
+Fadd(a,b)
+Ra+b
+~
+Gadd(2,3)
+F factorial(n)
+    ? n<=1
+        R 1
+    ;
+    R n*factorial($n-1)
+~
+G factorial(5)
+
+l score=10
+F add_score()
+    l score=score+5
+~
+add_score()
+G score
